@@ -2,49 +2,46 @@
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
 
-# Ejercicio básico con Nest JS
+# 📌 Car Dealership
 
-Creación de controller, services, dto e interfaces
+Un pequeño proyecto CRUD desarrollado con NestJS, pensado como ejemplo práctico sin base de datos. Permite gestionar un listado de autos (crear, leer, actualizar y eliminar) utilizando controladores y servicios en memoria.
 
-## Description
+## 🚀 Instalación
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+Clonar el repositorio
 
-## Project setup
+```bash
+$ git clone https://github.com/tuusuario/car-dealership.git
+```
+### Instalar dependencias
 
 ```bash
 $ npm install
 ```
 
-## Compile and run the project
+### Ejecutar en modo desarrollo
 
 ```bash
-# development
-$ npm run start
-
-# watch mode
 $ npm run start:dev
-
-# production mode
-$ npm run start:prod
 ```
 
-## Run tests
+## ✨ Características
 
-```bash
-# unit tests
-$ npm run test
+- Implementado con NestJS
+- CRUD completo de autos
+- Datos manejados en memoria (sin BD)
+- Ideal para aprender la estructura básica de un proyecto NestJS
 
-# e2e tests
-$ npm run test:e2e
+## Instalaciones de paquetes extras
 
-# test coverage
-$ npm run test:cov
-```
-
-## Instalaciones extras
+uuid: generación de identificadores únicos
 
 ```bash
 $ npm i uuid
+```
+
+class-validator y class-transformer: Validación y transformación de DTOs en @Body, @Query o @Params
+
+```bash
 $ npm i class-validator class-transformer
 ```
