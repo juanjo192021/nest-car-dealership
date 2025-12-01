@@ -5,23 +5,7 @@ import { CreateCarDto, UpdateCarDto } from './dto';
 
 @Injectable()
 export class CarsService {
-  private cars: Car[] = [
-    {
-      id: uuid(),
-      brand: 'Toyota',
-      model: 'Corolla',
-    },
-    {
-      id: uuid(),
-      brand: 'BMW',
-      model: 'X5',
-    },
-    {
-      id: uuid(),
-      brand: 'Ford',
-      model: 'Fiesta',
-    },
-  ];
+  private cars: Car[] = [];
 
   create(createCarDto: CreateCarDto) {
     const car: Car = {
@@ -33,7 +17,7 @@ export class CarsService {
   }
 
   findAll() {
-    return `This action returns all cars`;
+    return this.cars;
   }
 
   findOneById(id: string) {
@@ -71,5 +55,9 @@ export class CarsService {
     const car = this.findOneById(id);
     this.cars = this.cars.filter((c) => c.id !== car.id);
     return;
+  }
+
+  fillCarsWithSeedData(cars: Car[]){
+    this.cars = cars;
   }
 }
